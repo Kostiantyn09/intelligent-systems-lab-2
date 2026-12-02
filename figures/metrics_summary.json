@@ -1,0 +1,191 @@
+{
+  "dataset_summary": {
+    "n_rows": 303,
+    "n_cols": 14,
+    "n_features": 13,
+    "missing_total": 6,
+    "missing_by_column": {
+      "ca": 4,
+      "thal": 2
+    },
+    "class_distribution": {
+      "0": 164,
+      "1": 139
+    }
+  },
+  "preprocessing": {
+    "train_shape": [
+      242,
+      18
+    ],
+    "test_shape": [
+      61,
+      18
+    ],
+    "encoded_features_count": 18,
+    "feature_names": [
+      "age",
+      "sex",
+      "trestbps",
+      "chol",
+      "fbs",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "ca",
+      "cp_2",
+      "cp_3",
+      "cp_4",
+      "restecg_1",
+      "restecg_2",
+      "slope_2",
+      "slope_3",
+      "thal_6",
+      "thal_7"
+    ]
+  },
+  "rf_study": [
+    {
+      "param_name": "n_estimators",
+      "param_value": 10,
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8620689655172413,
+      "recall": 0.8928571428571429,
+      "f1": 0.8771929824561403
+    },
+    {
+      "param_name": "n_estimators",
+      "param_value": 50,
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8387096774193549,
+      "recall": 0.9285714285714286,
+      "f1": 0.8813559322033898
+    },
+    {
+      "param_name": "n_estimators",
+      "param_value": 100,
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8333333333333334,
+      "recall": 0.8928571428571429,
+      "f1": 0.8620689655172413
+    }
+  ],
+  "lr_study": [
+    {
+      "param_name": "C",
+      "param_value": 0.01,
+      "accuracy": 0.9016393442622951,
+      "precision": 0.8666666666666667,
+      "recall": 0.9285714285714286,
+      "f1": 0.896551724137931
+    },
+    {
+      "param_name": "C",
+      "param_value": 0.1,
+      "accuracy": 0.8524590163934426,
+      "precision": 0.8275862068965517,
+      "recall": 0.8571428571428571,
+      "f1": 0.8421052631578947
+    },
+    {
+      "param_name": "C",
+      "param_value": 1.0,
+      "accuracy": 0.819672131147541,
+      "precision": 0.7931034482758621,
+      "recall": 0.8214285714285714,
+      "f1": 0.8070175438596491
+    }
+  ],
+  "best_models": {
+    "random_forest": {
+      "label": "Random Forest (n=50)",
+      "metrics": {
+        "accuracy": 0.8852459016393442,
+        "precision": 0.8387096774193549,
+        "recall": 0.9285714285714286,
+        "f1": 0.8813559322033898,
+        "confusion_matrix": [
+          [
+            28,
+            5
+          ],
+          [
+            2,
+            26
+          ]
+        ]
+      }
+    },
+    "logistic_regression": {
+      "label": "Logistic Regression (C=0.01)",
+      "metrics": {
+        "accuracy": 0.9016393442622951,
+        "precision": 0.8666666666666667,
+        "recall": 0.9285714285714286,
+        "f1": 0.896551724137931,
+        "confusion_matrix": [
+          [
+            29,
+            4
+          ],
+          [
+            2,
+            26
+          ]
+        ]
+      }
+    },
+    "winner": "Logistic Regression (C=0.01)"
+  },
+  "kmeans": {
+    "k_values": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "inertias": [
+      4683.22,
+      4345.52,
+      4042.62,
+      3764.51,
+      3535.71,
+      3390.95,
+      3096.48,
+      2988.43,
+      2894.66
+    ],
+    "silhouette_scores": [
+      0.1453,
+      0.1181,
+      0.1344,
+      0.1225,
+      0.1416,
+      0.1458,
+      0.1557,
+      0.1438,
+      0.1494
+    ],
+    "optimal_k": 8,
+    "best_silhouette": 0.1557,
+    "cluster_sizes": {
+      "0": 70,
+      "1": 47,
+      "2": 62,
+      "3": 53,
+      "4": 4,
+      "5": 34,
+      "6": 17,
+      "7": 16
+    },
+    "pca_explained_variance": [
+      0.19,
+      0.0933
+    ]
+  }
+}

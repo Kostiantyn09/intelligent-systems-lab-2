@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.docx
+report_content.md
+defense_notes.md
+report_assets/
+build_report.py
+render_screenshots.py
+verify_pages/
